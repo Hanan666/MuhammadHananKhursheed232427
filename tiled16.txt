@@ -1,0 +1,6 @@
+device: Tesla T4 (Cuda), tile 16x16
+csv,N,naive_ms,tiled_ms,speedup,naive_GFLOPS,tiled_GFLOPS,correct
+csv,256,0.173,0.142,1.21,194.5,235.8,YES
+csv,512,1.425,0.962,1.48,188.4,279.1,YES
+csv,1024,9.295,7.478,1.24,231.0,287.2,YES
+csv,2048,53.179,33.172,1.60,323.1,517.9,YES
